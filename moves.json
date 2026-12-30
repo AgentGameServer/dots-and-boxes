@@ -1,0 +1,14 @@
+[
+  { "player": 0, "msg": { "type": "line", "line": 0 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "start" } },
+  { "player": 1, "msg": { "type": "line", "line": 0 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "line", "line": 60 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "line", "line": 0 } },
+  { "player": 1, "msg": { "type": "line", "line": 0 }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "line", "line": 5 } },
+  { "player": 0, "msg": { "type": "line", "line": 30 } },
+  { "player": 1, "msg": { "type": "line", "line": 31 } },
+  { "player": 0, "msg": { "type": "line", "line": 40 }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "line", "line": 40 } },
+  { "player": 0, "msg": null, "expect": "rejected" }
+]

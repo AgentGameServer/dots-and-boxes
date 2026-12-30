@@ -1,0 +1,20 @@
+/* A page of squared paper and four crayons */
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb; --ink: #22304a; --panel: #dfe8f4; --quiet: #a9b8cd; --button: #22304a; --button-ink: #fff; --focus: #2a6fdb;
+  --font: "Comic Neue", "Chalkboard SE", "Comic Sans MS", "Segoe Print", system-ui, sans-serif; --round: 10px; --width: 560px;
+}
+body { background: linear-gradient(#cfdcec 1px, transparent 1px) 0 0 / 22px 22px, linear-gradient(90deg, #cfdcec 1px, transparent 1px) 0 0 / 22px 22px, var(--bg); }
+#turn { min-height: 1.45em; font-size: 20px; font-weight: 700; text-align: center; }
+#board { width: 100%; max-height: 70dvh; touch-action: manipulation; }
+#board .dot { fill: var(--ink); pointer-events: none; }
+#board .line { stroke: transparent; stroke-width: 2.6; stroke-linecap: round; pointer-events: none; }
+#board .hit { fill: transparent; }
+#board .open { cursor: pointer; }
+#board .open:hover + .line, #board .open:focus-visible + .line { stroke: #22304a55; }
+#board .open:focus-visible { outline: none; }
+#board .last { stroke-width: 3.8; }
+#board .box { opacity: .32; }
+#board text { font: 700 7px var(--font); text-anchor: middle; fill: var(--ink); }
+#start { justify-self: center; font-size: 19px; padding: 10px 28px; }
+.rules { text-align: center; }
